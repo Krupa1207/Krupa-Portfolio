@@ -49,8 +49,10 @@ export function Education() {
   const y = useTransform(scrollYProgress, [0, 1], [80, -80]);
 
   return (
-    <section id="education" ref={ref} className="relative py-32 md:py-48">
-      <div className="relative mx-auto grid max-w-7xl gap-16 px-6 md:grid-cols-[1fr_1.4fr] md:px-10">
+    <section id="education" ref={ref} className="relative overflow-hidden py-32 md:py-48">
+      <AmbientLights variant="violet" density="medium" />
+
+      <div className="relative z-10 mx-auto grid max-w-7xl gap-16 px-6 md:grid-cols-[1fr_1.4fr] md:px-10">
         <motion.div style={{ y }} className="md:sticky md:top-32 md:self-start">
           <div className="font-mono text-xs uppercase tracking-[0.3em] text-[color:var(--neon-cyan,#22d3ee)]">
             02 — Education
