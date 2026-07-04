@@ -107,13 +107,13 @@ export function Hero() {
           </a>
 
           <a
-            href="#contact"
-            data-cursor="hover"
-            className="neon-border inline-flex items-center gap-2 rounded-full bg-white/[0.03] px-6 py-3 text-sm font-medium backdrop-blur-md transition hover:bg-white/[0.06]"
-          >
+          href="/resume.pdf"
+          download="KrupaDulobo_NY.pdf"
+          data-cursor="hover"
+          className="neon-border inline-flex items-center gap-2 rounded-full bg-white/[0.03] px-6 py-3 text-sm font-medium backdrop-blur-md transition hover:bg-white/[0.06]">
             <Download className="h-4 w-4" />
             <span>Download résumé</span>
-          </a>
+            </a>
         </motion.div>
       </div>
     </section>
