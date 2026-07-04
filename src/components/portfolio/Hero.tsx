@@ -107,8 +107,8 @@ export function Hero() {
           </a>
 
           <a
-          href="/resume.pdf"
-          download="KrupaDulobo_NY.pdf"
+          href="/KrupaDulobo_NY.pdf"
+          download="Krupa-Dulobo-Resume.pdf"
           data-cursor="hover"
           className="neon-border inline-flex items-center gap-2 rounded-full bg-white/[0.03] px-6 py-3 text-sm font-medium backdrop-blur-md transition hover:bg-white/[0.06]">
             <Download className="h-4 w-4" />
